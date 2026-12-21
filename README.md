@@ -32,6 +32,8 @@ I’m Ahmad, also known as **ABU NAR**. I build tools that help people understan
 
 ### GitHub activity
 
+![3D contribution calendar](profile-3d-contrib/profile-night-view.svg)
+
 ![Contribution streak](https://streak-stats.demolab.com/?user=8pog&background=0A0A0A&hide_border=true&ring=FF7100&fire=FF7100&currStreakLabel=FF7100&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=EEEEEE&dates=AAAAAA)
 
 <details>
