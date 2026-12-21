@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="294" viewBox="0 0 1200 294">
+<defs><pattern id="waves" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 32a32 32 0 0 1 64 0M6 32a26 26 0 0 1 52 0M12 32a20 20 0 0 1 40 0M18 32a14 14 0 0 1 28 0M24 32a8 8 0 0 1 16 0" stroke="#c5a475" fill="none"/></pattern><linearGradient id="shade"><stop stop-color="#181617" stop-opacity=".1"/><stop offset=".3" stop-color="#181617"/><stop offset=".7" stop-color="#181617"/><stop offset="1" stop-color="#181617" stop-opacity=".1"/></linearGradient></defs>
+<rect width="1200" height="294" fill="#181617"/><rect width="1200" height="294" fill="url(#waves)" opacity=".34"/><rect width="1200" height="294" fill="url(#shade)"/>
+<circle cx="151" cy="144" r="77" fill="#bd3923"/><path fill="#181617" d="M38 165l162-8-36 8 115 4-260 6zM88 190l152-6-75 9z"/>
+<svg x="278" y="36" width="644" height="174" xmlns="http://www.w3.org/2000/svg" viewBox="-13 -18 769 207">
+<defs>
+<filter id="ink" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".31 .56" numOctaves="3" result="grain"/>
+<feDisplacementMap in="SourceGraphic" in2="grain" scale="7" xChannelSelector="R" yChannelSelector="B"/>
+</filter>
+<g id="a">
+<path fill-rule="evenodd" d="M0 163 23 126 7 129 14 108 37 100 86 15 80 8 122 1 111 85 125 82 117 104 108 107 103 164 73 173 79 112 56 118 28 166 14 168 21 153ZM68 92 82 88 90 50Z"/>
+<path d="M0 168 45 95 8 167ZM72 157 78 121 74 158ZM108 163 114 116 111 151ZM7 103 67 85 15 104Z"/>
+</g>
+</defs>
+<g filter="url(#ink)" fill="#fff3dc">
+<use href="#a"/>
+<path fill-rule="evenodd" d="M110 162 149 33 133 38 140 13 Q249 -16 234 31 Q231 53 188 79 Q267 98 124 174ZM169 68Q229 23 181 31ZM145 134Q219 91 156 100Z"/>
+<path d="M246 10 283 4 Q228 180 271 120 Q291 91 314 5 L354 -1 340 21 Q291 178 233 167 Q191 164 246 10ZM224 81 241 22 222 94ZM311 9 280 93 301 28ZM113 148 133 82 119 117Z"/>
+<g fill="#ff825d">
+<path d="M356 164 406 21 398 5 433 0 446 90 479 2 511 -4 449 165 433 175 415 80 385 161ZM366 138 408 9 363 131ZM448 74 471 4 474 3Z"/>
+<use href="#a" x="463"/>
+<path fill-rule="evenodd" d="M576 166 616 38 599 41 610 14 Q704 -9 711 17 Q721 55 646 97 L733 167 706 158 718 171 626 116 608 165ZM630 77Q712 19 644 34Z"/>
+<path d="M603 9 677 -1 613 13ZM580 134 607 61 585 133ZM655 99 721 153 672 118ZM618 94 743 172 713 162Z"/>
+</g>
+</g></svg>
+<text x="606" y="251" text-anchor="middle" font-family="serif" font-size="22" letter-spacing="13" fill="#efd7af">RONIN</text>
+<g transform="translate(1028 82) rotate(5)" fill="#ede1c7"><rect width="72" height="130" rx="6" stroke="#dc5437" stroke-width="4" fill="#912919"/><text x="36" y="53" text-anchor="middle" font-family="serif" font-size="43">浪</text><text x="36" y="108" text-anchor="middle" font-family="serif" font-size="43">人</text></g></svg>
