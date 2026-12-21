@@ -43,7 +43,7 @@ I’m Ahmad, also known as **ABU NAR**. I build tools that help people understan
 
 ![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=8pog&theme=github_dark)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=8pog&theme=onedark&column=4&no-frame=true&margin-w=6)
+![Trophies](https://trophy.ryglcloud.net/?username=8pog&theme=onedark&column=4&no-frame=true&margin-w=6)
 
 </details>
 
